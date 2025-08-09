@@ -1,0 +1,67 @@
+# --------------------------------
+# Python
+# --------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+*.manifest
+*.spec
+.cache/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# mypy / pyright
+.mypy_cache/
+.pyright/
+
+# pipenv / poetry
+Pipfile.lock
+poetry.lock
+
+# IDEs / editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --------------------------------
+# dbt
+# --------------------------------
+# Diretórios gerados pelo dbt
+target/
+dbt_modules/
+
+# Perfis do dbt (credenciais locais)
+profiles.yml
+dbt_profile.yml
+
+# Logs
+logs/
+*.log
+
+target/
+dbt_packages/
+logs/
+
+
+# Arquivos temporários do dbt
+dbt_packages/
+
+# --------------------------------
+# Sistema
+# --------------------------------
+.DS_Store
+Thumbs.db
